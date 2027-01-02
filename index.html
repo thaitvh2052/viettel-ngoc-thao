@@ -243,6 +243,43 @@ footer.web{background:linear-gradient(120deg,var(--dark),var(--red2));color:#fff
 .ibox{max-width:55rem;margin:0 auto;background:var(--bg);border-radius:1.125rem;padding:1.125rem}
 .guide{font-size:.84375rem;line-height:1.75}
 .guide code{background:var(--pale);padding:.0625rem .375rem;border-radius:.375rem;font-size:.78125rem;word-break:break-all}
+/* Google Drive chi tiết kiểu trang công trình viễn thông: mục hướng dẫn
+   sổ xuống, khung nhập link + đồng bộ nằm dưới, trải sẵn không thun lại */
+.guide-sec{border:.09375rem solid var(--line);border-radius:.875rem;background:#fff;overflow:hidden;min-width:0;max-width:100%}
+.guide-sec[open]{border-color:#ffc9d2}
+.guide-sec summary{display:flex;align-items:center;gap:.5625rem;padding:.6875rem .875rem;font-weight:800;font-size:.875rem;cursor:pointer;list-style:none;min-height:2.75rem}
+.guide-sec summary::-webkit-details-marker{display:none}
+.guide-sec summary .num{width:1.75rem;height:1.75rem;flex:0 0 1.75rem;border-radius:.5625rem;background:var(--pale);color:var(--red2);border:.09375rem solid #ffc9d2;display:grid;place-items:center;font-size:.8125rem}
+.guide-sec summary .dg-chev{margin-left:auto;flex:none;display:flex;color:var(--red);transition:transform .2s}
+.guide-sec[open] summary .dg-chev{transform:rotate(180deg)}
+.guide-body{padding:.125rem .875rem .875rem;font-size:.84375rem;line-height:1.7;min-width:0}
+.guide-body p{margin:0 0 .625rem}
+.dg-line{display:block;margin-bottom:.3125rem;overflow-wrap:break-word}
+.dg-why{background:#fff5f7;border:.0625rem solid var(--line);border-radius:.8125rem;padding:.75rem .875rem}
+.dg-table{width:100%;border-collapse:collapse;margin:.25rem 0 .875rem;table-layout:fixed}
+.dg-table th{text-align:left;font-size:.75rem;color:var(--mut);padding:.5rem .625rem;border-bottom:.125rem solid var(--line)}
+.dg-table td{vertical-align:top;padding:.75rem .625rem;border-bottom:.0625rem solid var(--line);overflow-wrap:break-word;min-width:0}
+.dg-table th:first-child,.dg-table td:first-child{width:2.625rem;text-align:center}
+.dg-step{display:inline-grid;place-items:center;width:1.875rem;height:1.875rem;border-radius:.625rem;background:var(--pale);color:var(--red2);border:.09375rem solid #ffc9d2;font-weight:800;font-size:.875rem}
+.dg-where{display:block;font-weight:800;color:var(--red2);margin-bottom:.3125rem}
+.dg-go{color:var(--red2);font-weight:700;text-decoration:underline;text-underline-offset:.125rem;background:none;border:0;padding:0;font:inherit;cursor:pointer}
+.dg-ex{display:block;background:#2b0a10;color:#ffd9df;border-radius:.625rem;padding:.5625rem .75rem;font-size:.78125rem;margin:.375rem 0;white-space:pre-wrap;overflow-wrap:anywhere}
+.dg-links{display:flex;gap:.5625rem;flex-wrap:wrap;margin-bottom:.875rem}
+.dg-links a{display:inline-flex;align-items:center;min-height:2.625rem;padding:.5625rem .875rem;border:.09375rem solid #ffc9d2;border-radius:.75rem;color:var(--red2);font-weight:700;font-size:.8125rem;background:#fff}
+.dg-script-box{border:.09375rem solid var(--line);border-radius:.9375rem;padding:.875rem;background:#fff5f7;min-width:0}
+.dg-script-box.dg-flash{border-color:var(--red);box-shadow:0 0 0 .25rem rgba(230,0,35,.22)}
+.dg-code-title{font-weight:800;margin:0 0 .5625rem}
+.dg-code{background:#2b0a10;color:#ffe3e8;border-radius:.75rem;padding:.8125rem;font-size:.71875rem;line-height:1.6;max-height:18.75rem;overflow:auto;white-space:pre-wrap;overflow-wrap:anywhere;margin:0 0 .6875rem}
+.dg-copy-note{color:#0a8a4a;font-weight:700;margin:.5625rem 0 0;min-height:1.25rem}
+.dg-form{border:.09375rem solid #ffc9d2;border-radius:1rem;padding:1rem;background:#fff;margin-top:.875rem;font-size:.84375rem;line-height:1.7;min-width:0;max-width:100%}
+.dg-form h4{font-size:.90625rem;margin:0 0 .625rem}
+.dg-form p{margin:0 0 .625rem}
+.dg-actions{display:flex;gap:.5625rem;flex-wrap:wrap;margin-top:.8125rem}
+.dg-actions .btn{flex:1 1 12.5rem;justify-content:center;white-space:normal;text-align:center;min-width:0}
+.dg-status{font-weight:700;color:var(--red2);margin:.75rem 0 0;line-height:1.65;overflow-wrap:break-word}
+.dg-hide{display:none!important}
+.btn:disabled{opacity:.6}
+@media(max-width:560px){.dg-actions .btn{flex-basis:100%}.guide-body{padding:.125rem .625rem .75rem}.dg-table td{padding:.625rem .375rem}.dg-table th:first-child,.dg-table td:first-child{width:2.375rem}.dg-form{padding:.875rem .75rem}}
 @media(max-width:900px){.grid,.simgrid{grid-template-columns:repeat(2,minmax(0,1fr))}.svc8{grid-template-columns:repeat(4,minmax(0,1fr))}.hero .wrap{grid-template-columns:1fr}.hero img.ph{height:14.375rem}.two{grid-template-columns:1fr}nav.web a,nav.web button{padding:.4375rem .5rem;font-size:.78125rem;min-height:2.125rem}section.blk{scroll-margin-top:12.25rem}}
 @media(max-width:430px){.grid,.simgrid{gap:.5625rem}.card .im{height:6.25rem}.card .bd{padding:.625rem}.price{font-size:.84375rem}.buy{padding:.4375rem .5rem;font-size:.71875rem}.buy .ic{width:.8125rem;height:.8125rem}.logo{font-size:1.5rem}.sim .bd{padding:.625rem .6875rem .6875rem}.sim .band{padding:.5rem .625rem}.sim .band img{height:.875rem}.sim .band b{font-size:.6875rem}.sim .num{font-size:.96875rem}.hbtns .btn{padding:.5rem .625rem;font-size:.78125rem}}
 
@@ -1847,6 +1884,7 @@ function addSub(type,text){subs.unshift({type:type,text:text,time:new Date(),sta
  b.textContent=unread;b.classList.add("show");
  var bell=document.getElementById("bellBtn");bell.classList.remove("shaking");
  void bell.offsetWidth;bell.classList.add("shaking");
+ if(window.dgAutoSave)dgAutoSave();
  try{var AC=window.AudioContext||window.webkitAudioContext;
   if(AC){var ctx=addSub._ctx||(addSub._ctx=new AC());
    if(ctx.state==="suspended")ctx.resume();
@@ -2455,7 +2493,7 @@ function renderToi(){
   return '<div class="subrow"><div class="t"><span>'+esc(s.type)+'</span><span style="color:var(--mut);font-weight:600">'+
    s.time.toLocaleString("vi-VN")+'</span></div><div class="d">'+esc(s.text).replace(/\n/g,"<br>")+"</div>"+
    '<div class="acts"><button class="btn pale" onclick="copyText(subs['+subs.indexOf(s)+'].text,\'Đã sao chép\')">'+ic("copy")+'Sao chép</button>'+
-   '<button class="btn pale" onclick="subs.splice('+subs.indexOf(s)+',1);renderToi()">'+ic("trash")+'Xóa</button></div></div>'}).join("")||
+   '<button class="btn pale" onclick="subs.splice('+subs.indexOf(s)+',1);renderToi();if(window.dgAutoSave)dgAutoSave()">'+ic("trash")+'Xóa</button></div></div>'}).join("")||
   '<div class="empty">Chưa có tin khách gửi</div>')+"</div>"+
  '<div class="acard"><h3>'+ic("chart")+'Doanh số · KPI tháng</h3>'+kpiHTML()+
  '<button class="btn pale" style="margin-top:.375rem" onclick="toast(\'Đã tải dữ liệu mới\')">'+ic("send")+'Tải dữ liệu mới</button></div>'}
@@ -2470,6 +2508,7 @@ function keyIn(k,ctx){
  if(codeMode==="change"&&codeStage===1){codeFirst=c;codeStage=2;renderCodeGate(ctx);return}
  if(codeMode==="change"&&codeStage===2){
   if(c===codeFirst){ownerCode=c;codeFirst="";codeMode="enter";codeStage=0;codeFails=0;codeUnlocked=true;toast("Đã đổi mã bí mật");
+   if(window.dgAutoSave)dgAutoSave();
    if(ctx==="web")renderInternalBody();else renderToi()}
   else{toast("Hai lần nhập chưa khớp");codeStage=1;codeFirst="";renderCodeGate(ctx)}
   return}
@@ -2485,6 +2524,488 @@ function kpiHTML(){
   var c=r[1]>=80?"#0a8a4a":(r[1]>=50?"#e8a400":"#e60023");
   return '<div class="kpi"><div class="r"><span>'+r[0]+'</span><span style="color:'+c+'">'+r[1]+'%</span></div>'+
   '<div class="bar"><i style="width:'+Math.max(r[1],3)+'%;background:'+c+'"></i></div></div>'}).join("")}
+/* ===== GOOGLE DRIVE CHI TIẾT (kiểu trang công trình viễn thông) =====
+   Hướng dẫn 8 bước sổ xuống trong nội bộ web; khung nhập link Web app +
+   mật khẩu + nút đồng bộ nằm NGOÀI mục hướng dẫn, ngay dưới nó, trải sẵn
+   luôn không thun lại để dễ nhập. Dán link + mật khẩu là trang đọc/ghi
+   thật vào file ViettelNgocThao-Database trong Drive của chủ trang.
+   Link và mật khẩu chỉ giữ trong phiên mở trang này. */
+var promoState={title:"Combo Internet + TV360 1",
+ desc:"300 Mbps · Truyền hình TV360 qua ứng dụng trên Smart TV",price:210000};
+function applyPromo(){
+ document.getElementById("promoTitle").textContent=promoState.title;
+ document.getElementById("promoDesc").textContent=promoState.desc;
+ document.getElementById("promoPrice").innerHTML=fmt(promoState.price)+
+  '<small style="font-size:.75rem;font-weight:600">/tháng</small>'}
+var DG_CODE=[
+"// Ngọc Thảo Viettel — lưu dữ liệu nội bộ vào Google Drive của chủ trang",
+"// Dán toàn bộ đoạn này vào Apps Script (xóa code mẫu trước),",
+"// đổi OWNER_KEY thành mật khẩu đồng bộ riêng của chủ trang,",
+"// rồi Triển khai (Deploy) > Ứng dụng web (Web app)",
+"// Execute as: Me | Who has access: Anyone",
+"// Đọc / ghi dữ liệu nội bộ bắt buộc đúng OWNER_KEY.",
+"",
+"var OWNER_KEY = 'DOI-THANH-MAT-KHAU-DONG-BO';",
+"var FILE_NAME = 'ViettelNgocThao-Database';",
+"var SHEET_NAME = 'DuLieuViettelNgocThao';",
+"var CHUNK = 45000; // một ô Sheet chứa tối đa 50.000 ký tự, dữ liệu dài thì chia khúc",
+"",
+"function ownerOk_(k) {",
+"  return OWNER_KEY.length >= 12 &&",
+"    OWNER_KEY.indexOf('DOI-THANH') !== 0 &&",
+"    String(k || '') === OWNER_KEY;",
+"}",
+"",
+"function getSheet_() {",
+"  var files = DriveApp.getFilesByName(FILE_NAME);",
+"  var ss = files.hasNext() ? SpreadsheetApp.open(files.next())",
+"                           : SpreadsheetApp.create(FILE_NAME);",
+"  var sh = ss.getSheetByName(SHEET_NAME) || ss.insertSheet(SHEET_NAME);",
+"  if (sh.getLastRow() === 0) sh.appendRow(['key', 'data', 'updated_at']);",
+"  return sh;",
+"}",
+"",
+"function readAll_() {",
+"  var values = getSheet_().getDataRange().getValues();",
+"  var parts = {}, out = {};",
+"  for (var i = 1; i < values.length; i++) {",
+"    var m = String(values[i][0]).match(/^(.+?)(?:#(\\d+))?$/);",
+"    if (!m) continue;",
+"    if (!parts[m[1]]) parts[m[1]] = [];",
+"    parts[m[1]][m[2] ? +m[2] : 0] = String(values[i][1] || '');",
+"  }",
+"  for (var k in parts) out[k] = parts[k].join('');",
+"  return out;",
+"}",
+"",
+"function writeKey_(key, data) {",
+"  var sh = getSheet_();",
+"  var values = sh.getDataRange().getValues();",
+"  for (var i = values.length - 1; i >= 1; i--) {",
+"    var k = String(values[i][0]);",
+"    if (k === key || k.indexOf(key + '#') === 0) sh.deleteRow(i + 1);",
+"  }",
+"  var n = Math.max(1, Math.ceil(data.length / CHUNK));",
+"  for (var c = 0; c < n; c++) {",
+"    sh.appendRow([c === 0 ? key : key + '#' + c,",
+"                  data.substr(c * CHUNK, CHUNK), new Date()]);",
+"  }",
+"}",
+"",
+"function json_(obj) {",
+"  return ContentService.createTextOutput(JSON.stringify(obj))",
+"    .setMimeType(ContentService.MimeType.JSON);",
+"}",
+"",
+"function doGet(e) {",
+"  // Không trả dữ liệu qua đường link; tải dữ liệu phải gửi",
+"  // mật khẩu đồng bộ trong thân yêu cầu (action: 'load').",
+"  return json_({ ok: true, service: 'ViettelNgocThao' });",
+"}",
+"",
+"function doPost(e) {",
+"  var lock = LockService.getScriptLock();",
+"  lock.waitLock(30000);",
+"  try {",
+"    var body = JSON.parse(e.postData.contents || '{}');",
+"    if (!ownerOk_(body.ownerKey)) {",
+"      return json_({ ok: false, error: 'Mật khẩu đồng bộ chưa đúng' });",
+"    }",
+"    if (body.action === 'load') {",
+"      return json_({ ok: true, data: readAll_() });",
+"    }",
+"    if (body.action === 'save') {",
+"      if (body.name !== 'noiBo') {",
+"        return json_({ ok: false, error: 'unknown name' });",
+"      }",
+"      writeKey_(body.name,",
+"        typeof body.data === 'string' ? body.data : JSON.stringify(body.data));",
+"      return json_({ ok: true });",
+"    }",
+"    return json_({ ok: false, error: 'unknown action' });",
+"  } catch (err) {",
+"    return json_({ ok: false, error: String(err) });",
+"  } finally {",
+"    lock.releaseLock();",
+"  }",
+"}"
+].join("\n");
+var dgState={url:"",key:"",busy:false,status:""};
+function dgSnapshot(){
+ return {sao_luu_luc:new Date().toISOString(),
+  subs:subs.map(function(s){return{type:s.type,text:s.text,
+   time:(s.time instanceof Date?s.time:new Date(s.time)).toISOString(),
+   status:s.status||"Mới"}}),
+  promo:promoState,ownerCode:ownerCode}}
+function dgApply(d){
+ if(!d||typeof d!=="object")return;
+ if(Array.isArray(d.subs))subs=d.subs.map(function(s){
+  return{type:s.type||"",text:s.text||"",
+   time:s.time?new Date(s.time):new Date(),status:s.status||"Mới"}});
+ if(d.promo&&typeof d.promo==="object"){
+  if(d.promo.title)promoState.title=String(d.promo.title);
+  if(d.promo.desc)promoState.desc=String(d.promo.desc);
+  if(+d.promo.price)promoState.price=+d.promo.price;
+  applyPromo()}
+ if(typeof d.ownerCode==="string"&&/^\d{6}$/.test(d.ownerCode))
+  ownerCode=d.ownerCode;
+ if(document.getElementById("internal").classList.contains("show")&&codeUnlocked)
+  renderInternalBody()}
+function dgSetStatus(t){
+ dgState.status=t;
+ var e=document.getElementById("dgStatus");if(e)e.textContent=t}
+function dgContextHint(){
+ if(navigator&&navigator.onLine===false)
+  return "Máy đang mất mạng — nối Wi-Fi/4G rồi bấm lại nhé.";
+ var inFrame=false;
+ try{inFrame=window.self!==window.top}catch(e){inFrame=true}
+ if(inFrame)
+  return "Trang đang mở trong khung xem trước của ứng dụng khác — khung đó chặn trang gọi tới Google. Anh mở trang trực tiếp bằng Chrome (không qua khung xem trước), tắt VPN rồi bấm lại; riêng nút Đồng bộ lên Drive trang đã tự gửi bằng đường dự phòng.";
+ return "Anh thử tắt VPN, tắt tiện ích chặn quảng cáo cho trang này, mở trang trực tiếp bằng Chrome, hoặc đổi Wi-Fi/4G rồi bấm lại nhé."}
+function dgServerResult(j){
+ if(j&&j.ok)return j;
+ var err=new Error((j&&j.error)||"Drive chưa nhận dữ liệu");
+ err.dgServer=true;throw err}
+function dgFetchOnce(payload){
+ var ctrl=("AbortController" in window)?new AbortController():null;
+ var timer=ctrl?setTimeout(function(){ctrl.abort()},45000):null;
+ return fetch(dgState.url,{method:"POST",mode:"cors",credentials:"omit",
+  referrerPolicy:"no-referrer",redirect:"follow",cache:"no-store",
+  headers:{"Content-Type":"text/plain;charset=utf-8"},
+  body:JSON.stringify(payload),signal:ctrl?ctrl.signal:undefined})
+  .then(function(r){return r.json()})
+  .then(function(j){if(timer)clearTimeout(timer);return dgServerResult(j)},
+        function(e){if(timer)clearTimeout(timer);throw e})}
+function dgXhrOnce(payload){
+ return new Promise(function(resolve,reject){
+  var xhr=new XMLHttpRequest();
+  xhr.open("POST",dgState.url,true);xhr.timeout=45000;
+  xhr.setRequestHeader("Content-Type","text/plain;charset=utf-8");
+  xhr.onload=function(){
+   try{resolve(dgServerResult(JSON.parse(xhr.responseText)))}
+   catch(e){reject(e&&e.dgServer?e:new Error("Failed to fetch"))}};
+  xhr.onerror=function(){reject(new Error("Failed to fetch"))};
+  xhr.ontimeout=function(){reject(new Error("timeout"))};
+  xhr.send(JSON.stringify(payload))})}
+function dgFormSave(payload){
+ return new Promise(function(resolve){
+  var frameName="dgFrame"+Date.now();
+  var frame=document.createElement("iframe");
+  frame.name=frameName;frame.style.display="none";
+  frame.setAttribute("aria-hidden","true");
+  var form=document.createElement("form");
+  form.method="POST";form.action=dgState.url;form.target=frameName;
+  form.enctype="text/plain";form.acceptCharset="UTF-8";form.style.display="none";
+  var p={};for(var k in payload)p[k]=payload[k];p._pad="";
+  var s=JSON.stringify(p),marker='"_pad":""',i=s.lastIndexOf(marker);
+  var input=document.createElement("input");
+  input.type="hidden";input.name=s.slice(0,i)+'"_pad":"';input.value='"}';
+  form.appendChild(input);
+  var done=false,stage=0,sentAt=0;
+  function finish(){
+   if(done)return;done=true;
+   setTimeout(function(){
+    if(frame.parentNode)frame.parentNode.removeChild(frame);
+    if(form.parentNode)form.parentNode.removeChild(form)},500);
+   resolve({ok:true,unverified:true,viaForm:true})}
+  function submitForm(){
+   if(stage>0)return;stage=1;sentAt=Date.now();
+   try{form.submit()}catch(e){finish();return}
+   setTimeout(finish,45000)}
+  frame.onload=function(){
+   if(stage===0){submitForm();return}
+   var waited=Date.now()-sentAt;
+   setTimeout(finish,waited<2500?2500-waited:300)};
+  frame.src="about:blank";
+  document.body.appendChild(frame);
+  document.body.appendChild(form);
+  setTimeout(submitForm,2000)})}
+function dgWait(ms){return new Promise(function(res){setTimeout(res,ms)})}
+function dgVerifySaved(payload){
+ return dgFetchOnce({action:"load",ownerKey:dgState.key})
+  .then(function(j){
+   var raw=j&&j.data?j.data.noiBo:"",sentAt="",gotAt="";
+   try{sentAt=JSON.parse(payload.data).sao_luu_luc||""}catch(x){}
+   try{gotAt=JSON.parse(raw).sao_luu_luc||""}catch(x){}
+   if(raw&&sentAt&&gotAt===sentAt)return{ok:true,verified:true};
+   return{ok:true,unverified:true}})
+  .catch(function(){return{ok:true,unverified:true}})}
+function dgPost(payload){
+ return dgFetchOnce(payload)
+  .catch(function(e){
+   if(e&&e.dgServer)throw e;
+   return dgWait(1200).then(function(){return dgFetchOnce(payload)})})
+  .catch(function(e){
+   if(e&&e.dgServer)throw e;
+   return dgXhrOnce(payload)})
+  .catch(function(e){
+   if((e&&e.dgServer)||payload.action!=="save")throw e;
+   return fetch(dgState.url,{method:"POST",mode:"no-cors",credentials:"omit",
+    referrerPolicy:"no-referrer",redirect:"follow",cache:"no-store",
+    headers:{"Content-Type":"text/plain;charset=utf-8"},
+    body:JSON.stringify(payload)})
+    .then(function(){return dgVerifySaved(payload)})
+    .catch(function(){
+     return dgFormSave(payload).then(function(r){
+      return dgVerifySaved(payload).then(function(v){return v.verified?v:r})})})})}
+function dgReadForm(){
+ var url=(document.getElementById("dgUrl").value||"").trim().replace(/\?.*$/,"");
+ var key=document.getElementById("dgKey").value;
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url)){
+  dgSetStatus("Link chưa đúng dạng https://script.google.com/macros/s/…/exec — copy lại link Web app ở bước 8 nhé.");
+  document.getElementById("dgUrl").focus();return false}
+ if(key.length<12){
+  dgSetStatus("Mật khẩu đồng bộ chưa đủ 12 ký tự — nhập đúng mật khẩu đã đặt ở dòng OWNER_KEY bước 4 nhé.");
+  document.getElementById("dgKey").focus();return false}
+ dgState.url=url;dgState.key=key;return true}
+function dgRun(up){
+ if(dgState.busy||!dgReadForm())return;
+ dgState.busy=true;
+ var btns=["dgUp","dgDown","dgCheck"].map(function(id){
+  return document.getElementById(id)});
+ btns.forEach(function(b){if(b)b.disabled=true});
+ dgSetStatus(up?"Đang đồng bộ lên Google Drive của chủ trang…"
+               :"Đang tải dữ liệu từ Google Drive của chủ trang về…");
+ var job=up?dgPost({action:"save",name:"noiBo",ownerKey:dgState.key,
+                    data:JSON.stringify(dgSnapshot())})
+           :dgPost({action:"load",ownerKey:dgState.key});
+ job.then(function(j){
+  if(up){
+   if(j&&j.unverified){
+    dgSetStatus("Trang đã thử gửi dữ liệu lên Drive bằng đường dự phòng, nhưng chưa xác nhận được Google đã ghi (máy này chặn trang đọc phản hồi, hoặc mật khẩu đồng bộ chưa đúng). Anh mở Drive xem file ViettelNgocThao-Database có vừa cập nhật giờ mới không; chưa thấy thì tắt VPN, mở trang bằng Chrome rồi bấm Đồng bộ lại nhé.");
+    toast("Đã thử gửi — chưa xác nhận được, kiểm tra Drive giúp em nhé");
+    return}
+   dgSetStatus("Đã đồng bộ lên Drive ✓ Dữ liệu nằm trong file ViettelNgocThao-Database trong Drive của chủ trang.");
+   toast("Đã đồng bộ lên Google Drive ✓");
+   return}
+  var raw=j&&j.data?j.data.noiBo:"";
+  if(!raw){
+   dgSetStatus("Đã nối được Drive, nhưng trên Drive chưa có bản dữ liệu nào. Bấm Đồng bộ dữ liệu này lên Drive trước nhé.");
+   return}
+  dgApply(JSON.parse(raw));
+  dgSetStatus("Đã tải dữ liệu từ Drive về ✓ Tin khách gửi, ưu đãi tháng và mã nội bộ đã theo bản trên Drive.");
+  toast("Đã tải dữ liệu từ Drive ✓")
+ }).catch(function(e){
+  var em=e&&e.message?e.message:"";
+  if(/failed to fetch|load failed|networkerror|aborted|timeout/i.test(em)){
+   dgSetStatus("Máy này chưa gọi được tới link Web app (Failed to fetch). Anh bấm Mở link Web app trong thẻ mới ↗ ở dưới: thẻ mới hiện {\"ok\":true,\"service\":\"ViettelNgocThao\"} là link tốt, đừng triển khai lại. "+dgContextHint())
+  }else{
+   dgSetStatus("Chưa nối được: "+(em||"kiểm tra lại link Web app và mật khẩu đồng bộ")+". Kiểm tra bước 6–7 đã chọn Web app, Execute as: Me, Who has access: Anyone chưa nhé.")}
+ }).then(function(){
+  dgState.busy=false;
+  btns.forEach(function(b){if(b)b.disabled=false});
+  ["dgUp","dgDown","dgCheck"].forEach(function(id){
+   var b=document.getElementById(id);if(b)b.disabled=false})})}
+/* Tự lưu lên Drive khi có tin mới / lưu ưu đãi / đổi mã / xóa tin:
+   chỉ chạy khi đã nối Drive trong phiên này, không hỏi lại mật khẩu. */
+function dgAutoSave(){
+ if(!dgState.url||!dgState.key||dgState.busy)return false;
+ dgState.busy=true;
+ dgPost({action:"save",name:"noiBo",ownerKey:dgState.key,
+         data:JSON.stringify(dgSnapshot())})
+ .then(function(j){
+  dgSetStatus((j&&j.unverified)
+   ?"Trang đã thử lưu lên Drive bằng đường dự phòng, chưa xác nhận được Google đã ghi — anh bấm Đồng bộ dữ liệu này lên Drive để chắc chắn nhé."
+   :"Đã lưu lên Drive ✓ Dữ liệu nằm trong file ViettelNgocThao-Database.")})
+ .catch(function(){
+  dgSetStatus("Chưa lưu được lên Drive — anh kiểm tra link / mật khẩu đồng bộ rồi bấm Đồng bộ dữ liệu này lên Drive nhé.")})
+ .then(function(){dgState.busy=false});
+ return true}
+function dgCopyScript(){
+ var btn=document.getElementById("dgCopy"),
+     note=document.getElementById("dgCopyNote");
+ function done(){
+  if(btn)btn.innerHTML=ic("check")+"Đã sao chép ✓";
+  if(note)note.textContent="Qua Apps Script, xóa code mẫu rồi dán toàn bộ vào (bước 2–3).";
+  setTimeout(function(){if(btn)btn.innerHTML=ic("copy")+"Sao chép đoạn script"},2600)}
+ function fallback(){
+  var ta=document.createElement("textarea");
+  ta.value=DG_CODE;ta.style.position="fixed";ta.style.opacity="0";
+  document.body.appendChild(ta);ta.select();
+  try{document.execCommand("copy");done()}
+  catch(e){if(note)note.textContent="Chưa sao chép được — nhấn giữ đoạn script để chép tay nhé."}
+  document.body.removeChild(ta)}
+ if(navigator.clipboard&&navigator.clipboard.writeText)
+  navigator.clipboard.writeText(DG_CODE).then(done,fallback);
+ else fallback()}
+function dgCopyGo(){
+ var box=document.getElementById("dgScriptBox");
+ if(box){
+  var calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+  box.scrollIntoView({behavior:calm?"auto":"smooth",block:"center"});
+  box.classList.remove("dg-flash");void box.offsetWidth;
+  box.classList.add("dg-flash");
+  setTimeout(function(){box.classList.remove("dg-flash")},2800)}
+ dgCopyScript()}
+function dgFocusGo(which){
+ var target=document.getElementById(
+  which==="url"?"dgUrl":which==="up"?"dgUp":"dgDown");
+ if(!target)return;
+ var calm=window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+ target.scrollIntoView({behavior:calm?"auto":"smooth",block:"center"});
+ setTimeout(function(){target.focus({preventScroll:true})},450)}
+function dgUrlIn(el){
+ var url=el.value.trim().replace(/\?.*$/,"");
+ var a=document.getElementById("dgOpen");
+ if(!a)return;
+ if(/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url)){
+  a.href=url;a.classList.remove("dg-hide")}
+ else a.classList.add("dg-hide")}
+function dgCheck(){
+ if(dgState.busy)return;
+ var url=(document.getElementById("dgUrl").value||"").trim().replace(/\?.*$/,"");
+ if(!/^https:\/\/script\.google\.com\/macros\/s\/[A-Za-z0-9_-]+\/exec$/.test(url)){
+  dgSetStatus("Link chưa đúng dạng https://script.google.com/macros/s/…/exec — copy lại link Web app ở bước 8 nhé.");
+  document.getElementById("dgUrl").focus();return}
+ var btn=document.getElementById("dgCheck");btn.disabled=true;
+ dgSetStatus("Đang kiểm tra link Web app…");
+ function checkXhr(){
+  return new Promise(function(resolve,reject){
+   var xhr=new XMLHttpRequest();
+   xhr.open("GET",url,true);xhr.timeout=30000;
+   xhr.onload=function(){
+    try{resolve(JSON.parse(xhr.responseText))}catch(e){reject(e)}};
+   xhr.onerror=function(){reject(new Error("Failed to fetch"))};
+   xhr.ontimeout=function(){reject(new Error("timeout"))};
+   xhr.send()})}
+ fetch(url,{method:"GET",mode:"cors",credentials:"omit",
+  referrerPolicy:"no-referrer",redirect:"follow",cache:"no-store"})
+  .then(function(r){return r.json()})
+  .catch(function(){return checkXhr()})
+  .then(function(j){
+   if(j&&j.ok&&j.service==="ViettelNgocThao"){
+    dgSetStatus("Link Web app chạy tốt ✓ Nhập mật khẩu đồng bộ rồi bấm Đồng bộ dữ liệu này lên Drive (lần đầu) hoặc Tải dữ liệu từ Drive về (máy mới) nhé.")
+   }else if(j&&j.ok&&j.service){
+    dgSetStatus("Link chạy được nhưng đoạn script trên Google là của trang khác ("+j.service+") — một link Web app chỉ dùng cho một trang, anh tạo dự án Apps Script riêng cho trang Ngọc Thảo Viettel này nhé.")
+   }else{
+    dgSetStatus("Link mở được nhưng Google trả về không đúng đoạn script của trang này — kiểm tra lại đã dán đúng đoạn script và triển khai bản mới nhất chưa nhé.")}})
+  .catch(function(){
+   dgSetStatus("Máy này chưa gọi được tới link Web app (Failed to fetch) bằng cả hai đường gọi. Anh bấm Mở link Web app trong thẻ mới ↗ ngay bên cạnh: thẻ mới hiện {\"ok\":true,\"service\":\"ViettelNgocThao\"} là link tốt và đã để Anyone, lỗi nằm ở chỗ mở trang trên máy này. "+dgContextHint())})
+  .then(function(){btn.disabled=false})}
+/* Sau mỗi lần dựng lại nội bộ: đổ đoạn script vào khung, trả lại link /
+   mật khẩu / dòng trạng thái đã nhập trong phiên, gắn rà chuột sổ hướng
+   dẫn (rời ra tự thu, chạm vào giữ mở, chạm lại đóng). Khung nhập link +
+   đồng bộ ở dưới không gắn thu lại — trải sẵn luôn. */
+function dgMount(){
+ var code=document.getElementById("dgCode");
+ if(code)code.textContent=DG_CODE;
+ var u=document.getElementById("dgUrl"),k=document.getElementById("dgKey");
+ if(u&&dgState.url){u.value=dgState.url;dgUrlIn(u)}
+ if(k&&dgState.key)k.value=dgState.key;
+ if(dgState.status)dgSetStatus(dgState.status);
+ var sec=document.getElementById("guide-drive");
+ if(!sec)return;
+ var pinned=false;
+ sec.addEventListener("pointerenter",function(e){
+  if(e.pointerType==="touch")return;sec.open=true});
+ sec.addEventListener("pointerleave",function(e){
+  if(e.pointerType==="touch")return;
+  if(!pinned)sec.open=false});
+ var sum=sec.querySelector("summary");
+ if(sum)sum.addEventListener("click",function(e){
+  e.preventDefault();
+  pinned=!pinned;sec.open=pinned})}
+function driveGuideHTML(){return `
+<div class="panel" style="margin-top:1rem"><h3>${ic("globe")}Kết nối Google Drive</h3>
+<details class="guide-sec" id="guide-drive"><summary><span class="num">${ic("globe")}</span>Hướng dẫn gắn Google Drive — làm một lần, khoảng 3 phút<span class="dg-chev">${ic("chev")}</span></summary><div class="guide-body">
+<p><span class="dg-line">Làm <b>một lần, khoảng 3 phút</b> bằng <b>Gmail của chủ trang</b> là tin khách gửi (đơn gói, lịch hẹn, báo hỏng, tư vấn, thu cước), ưu đãi tháng và mã nội bộ đã đổi đồng bộ về Google Drive của chủ trang.</span>
+<span class="dg-line">Làm trên máy tính dễ nhất; điện thoại vẫn làm được nhưng dán code hơi khó.</span>
+<span class="dg-line">Chữ <span class="dg-go">màu đỏ gạch dưới</span> là bấm được: bấm vô là mở đúng chỗ đó luôn.</span></p>
+<p class="dg-why"><span class="dg-line"><b>Vì sao phải dán đoạn script này?</b></span>
+<span class="dg-line">Đăng nhập Google thẳng từ trang bị Google chặn <b>origin_mismatch</b> vì tên miền trang chưa đăng ký trong Google Cloud Console.</span>
+<span class="dg-line">Đoạn script dưới đây chạy bằng chính tài khoản Drive của chủ trang nên không bị chặn đó.</span>
+<span class="dg-line">Dữ liệu sẽ nằm trong file <b>ViettelNgocThao-Database</b> trong Drive của chủ trang.</span></p>
+<table class="dg-table"><thead><tr><th>Bước</th><th>Làm gì — làm ở đâu</th></tr></thead><tbody>
+<tr><td><span class="dg-step">1</span></td><td>
+<span class="dg-where">Google Drive của chủ trang</span>
+<span class="dg-line">Mở <a class="dg-go" href="https://drive.google.com/" target="_blank" rel="noopener">drive.google.com ↗</a>, đăng nhập Gmail của chủ trang.</span>
+<span class="dg-line">Bấm <a class="dg-go" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Mới (New) ↗</a> ở góc trên trái → <a class="dg-go" href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Thêm (More) ↗</a> → <a class="dg-go" href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">Google Apps Script ↗</a>.</span>
+<span class="dg-line">Bấm chữ <b>Google Apps Script</b> ở trên là mở thẳng dự án mới, khỏi tìm trong menu.</span>
+<span class="dg-line">Không thấy mục đó thì mở thẳng <a class="dg-go" href="https://script.google.com/" target="_blank" rel="noopener">script.google.com ↗</a> rồi bấm <a class="dg-go" href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">Dự án mới (New project) ↗</a>.</span>
+</td></tr>
+<tr><td><span class="dg-step">2</span></td><td>
+<span class="dg-where">Apps Script — khung soạn code</span>
+<span class="dg-line">Xóa hết code mẫu có sẵn (mấy dòng <b>function myFunction</b>).</span>
+<span class="dg-line">Để khung soạn code trống hẳn rồi mới qua bước 3.</span>
+</td></tr>
+<tr><td><span class="dg-step">3</span></td><td>
+<span class="dg-where">Trang này → Apps Script</span>
+<span class="dg-line">Quay lại trang này, bấm <button class="dg-go" type="button" onclick="dgCopyGo()">Sao chép đoạn script ↓</button>.</span>
+<span class="dg-line">Bấm vô chữ đỏ đó là trang tự chạy xuống đúng đoạn script ở dưới bảng này, khung script sáng lên và sao chép luôn.</span>
+<span class="dg-line">Qua <a class="dg-go" href="https://script.google.com/" target="_blank" rel="noopener">Apps Script ↗</a>, dán toàn bộ vào khung trống.</span>
+<span class="dg-line">Máy tính: <b>Ctrl + V</b>. Điện thoại: nhấn giữ trong khung → <b>Dán</b>.</span>
+</td></tr>
+<tr><td><span class="dg-step">4</span></td><td>
+<span class="dg-where">Trong đoạn script vừa dán</span>
+<span class="dg-line">Tìm dòng <b>OWNER_KEY</b> ở gần đầu, dòng đó đang là:</span>
+<code class="dg-ex">var OWNER_KEY = 'DOI-THANH-MAT-KHAU-DONG-BO';</code>
+<span class="dg-line">Xóa chữ <b>DOI-THANH-MAT-KHAU-DONG-BO</b> đi.</span>
+<span class="dg-line">Gõ mật khẩu đồng bộ của chủ trang <b>sau dấu bằng (=)</b>, nằm <b>giữa hai dấu nháy đơn (' ')</b>.</span>
+<span class="dg-line">Giữ nguyên hai dấu nháy đơn và dấu chấm phẩy (;) ở cuối dòng, đừng xóa.</span>
+<span class="dg-line">Ví dụ gõ xong dòng đó thành (chỉ là ví dụ, chủ trang tự đặt mật khẩu riêng khác ví dụ này):</span>
+<code class="dg-ex">var OWNER_KEY = 'MatKhauDongBo2026';</code>
+<span class="dg-line">Mật khẩu <b>ít nhất 12 ký tự</b>, nên gõ chữ và số liền nhau, không để khoảng trắng.</span>
+<span class="dg-line">Chỉ chủ trang biết mật khẩu này, không gửi cho ai. Bước 8 nhập lại đúng mật khẩu đó.</span>
+</td></tr>
+<tr><td><span class="dg-step">5</span></td><td>
+<span class="dg-where">Apps Script</span>
+<span class="dg-line">Bấm biểu tượng <b>đĩa Lưu</b>.</span>
+<span class="dg-line">Đặt tên dự án: <b>ViettelNgocThao</b>.</span>
+</td></tr>
+<tr><td><span class="dg-step">6</span></td><td>
+<span class="dg-where">Apps Script — góc trên phải</span>
+<span class="dg-line">Bấm <b>Triển khai (Deploy)</b> ở góc trên phải.</span>
+<span class="dg-line">Chọn <b>Bản triển khai mới (New deployment)</b>.</span>
+<span class="dg-line">Bấm bánh răng → chọn <b>Ứng dụng web (Web app)</b>.</span>
+</td></tr>
+<tr><td><span class="dg-step">7</span></td><td>
+<span class="dg-where">Khung triển khai của Google</span>
+<span class="dg-line">Đặt <b>Thực thi với tư cách (Execute as): Tôi (Me)</b>.</span>
+<span class="dg-line">Đặt <b>Ai có quyền truy cập (Who has access): Bất kỳ ai (Anyone)</b> — để trang gọi được vào Drive; đọc hay ghi dữ liệu vẫn bắt buộc đúng mật khẩu đồng bộ ở bước 4.</span>
+<span class="dg-line">Bấm <b>Triển khai</b>.</span>
+<span class="dg-line">Google hỏi cấp quyền thì chọn Gmail của chủ trang → <b>Cho phép</b>.</span>
+<span class="dg-line">Google cảnh báo chưa xác minh thì bấm <b>Nâng cao (Advanced)</b> → <b>Đi tới ViettelNgocThao</b> → <b>Cho phép</b>.</span>
+<span class="dg-line"><b>Đã triển khai rồi mà trang báo Failed to fetch</b>: bấm <b>Mở link Web app trong thẻ mới ↗</b> ở khung dưới, thẻ mới hiện <b>{"ok":true,"service":"ViettelNgocThao"}</b> là link tốt, đừng triển khai lại — lỗi nằm ở chỗ máy/trình duyệt đang mở trang chặn đường gọi (mở trong khung xem trước của ứng dụng khác, tiện ích chặn quảng cáo, VPN, mạng). Mở trang trực tiếp bằng Chrome, tắt VPN, tắt chặn quảng cáo cho trang này hoặc đổi Wi-Fi/4G rồi bấm lại; riêng <b>Đồng bộ dữ liệu này lên Drive</b> trang tự gửi bằng đường dự phòng. Chỉ khi mở thẳng link Web app mà Google bắt đăng nhập mới cần qua Apps Script bấm <b>Triển khai (Deploy) → Quản lý bản triển khai (Manage deployments)</b> → bút chì sửa bản hiện tại → <b>Ai có quyền truy cập (Who has access): Bất kỳ ai (Anyone)</b> → <b>Phiên bản (Version): Phiên bản mới (New version)</b> → <b>Triển khai</b>; sửa bản hiện tại để giữ nguyên link, <b>đừng tạo Bản triển khai mới</b> (sẽ ra link khác).</span>
+</td></tr>
+<tr><td><span class="dg-step">8</span></td><td>
+<span class="dg-where">Google → quay lại trang này</span>
+<span class="dg-line">Google hiện <b>link Web app</b> dạng <b>https://script.google.com/macros/s/…/exec</b>.</span>
+<span class="dg-line">Copy link đó, dán vào <button class="dg-go" type="button" onclick="dgFocusGo('url')">ô Link Web app ↓</button> ở khung dưới đây.</span>
+<span class="dg-line">Nhập mật khẩu đồng bộ đúng y chang mật khẩu đã gõ sau dấu bằng ở bước 4 (chỉ gõ mật khẩu, không gõ hai dấu nháy đơn).</span>
+<span class="dg-line">Bấm <button class="dg-go" type="button" onclick="dgFocusGo('up')">Đồng bộ dữ liệu này lên Drive ↓</button> (lần đầu) hoặc <button class="dg-go" type="button" onclick="dgFocusGo('down')">Tải dữ liệu từ Drive về ↓</button> (máy mới).</span>
+<span class="dg-line"><b>Không gửi mật khẩu Google, không gửi mật khẩu đồng bộ.</b></span>
+</td></tr>
+</tbody></table>
+<div class="dg-links">
+<a href="https://drive.google.com/drive/my-drive" target="_blank" rel="noopener">Mở Google Drive — nút Mới ở góc trên trái ↗</a>
+<a href="https://script.google.com/home/projects/create" target="_blank" rel="noopener">Tạo thẳng dự án Apps Script mới ↗</a>
+</div>
+<div class="dg-script-box" id="dgScriptBox">
+<p class="dg-code-title">Đoạn script dán vào Apps Script (bước 3) — bấm nút đỏ ở dưới để sao chép</p>
+<pre class="dg-code" id="dgCode"></pre>
+<button class="btn" type="button" id="dgCopy" onclick="dgCopyScript()">${ic("copy")}Sao chép đoạn script</button>
+<p class="dg-copy-note" id="dgCopyNote" role="status" aria-live="polite"></p>
+</div>
+</div></details>
+<div class="dg-form" id="dgForm">
+<h4>Nhập link Web app + mật khẩu đồng bộ (bước 8)</h4>
+<p><span class="dg-line">Lần đầu nối xong bấm <b>Đồng bộ dữ liệu này lên Drive</b> để đưa dữ liệu hiện tại lên.</span>
+<span class="dg-line">Máy mới, muốn lấy bản trên Drive về thì bấm <b>Tải dữ liệu từ Drive về</b> — bản trên Drive sẽ thay dữ liệu đang xem trên máy này.</span>
+<span class="dg-line">Link và mật khẩu chỉ giữ trong phiên mở trang này; đóng trang mở lại thì dán/nhập lại.</span>
+<span class="dg-line"><b>Một link Web app chỉ dùng cho một trang này thôi.</b> Một Drive giữ được dữ liệu của nhiều trang: mỗi trang tạo một dự án Apps Script riêng để có link và mật khẩu đồng bộ riêng, đồng thời đặt tên file dữ liệu riêng cho trang đó (dòng <b>FILE_NAME</b> trong đoạn script; trang này đang dùng <b>ViettelNgocThao-Database</b>). Dùng chung một link, hoặc chung một tên file trong cùng một Drive, thì dữ liệu các trang sẽ đè lên nhau. Tạo dự án Apps Script mới là ra link Web app mới; sửa bản triển khai của dự án cũ thì link cũ giữ nguyên.</span></p>
+<label class="lb" for="dgUrl">Link Web app</label>
+<input class="inp" id="dgUrl" type="url" inputmode="url" autocomplete="off" placeholder="https://script.google.com/macros/s/…/exec" oninput="dgUrlIn(this)">
+<label class="lb" for="dgKey">Mật khẩu đồng bộ (đã đặt ở bước 4)</label>
+<input class="inp" id="dgKey" type="password" autocomplete="current-password" placeholder="Ít nhất 12 ký tự, chỉ chủ trang biết">
+<div class="dg-actions">
+<button class="btn" type="button" id="dgUp" onclick="dgRun(true)">${ic("send")}Đồng bộ dữ liệu này lên Drive</button>
+<button class="btn pale" type="button" id="dgDown" onclick="dgRun(false)">${ic("check")}Tải dữ liệu từ Drive về</button>
+<button class="btn pale" type="button" id="dgCheck" onclick="dgCheck()">${ic("globe")}Kiểm tra link Web app</button>
+<a class="btn pale dg-hide" id="dgOpen" href="https://script.google.com/" target="_blank" rel="noopener">Mở link Web app trong thẻ mới ↗</a>
+</div>
+<p class="dg-status" id="dgStatus" role="status" aria-live="polite"></p>
+</div>
+</div>`}
 /* ===== NỘI BỘ WEB ===== */
 function openInternal(){
  document.getElementById("internal").classList.add("show");
@@ -2500,9 +3021,9 @@ function renderInternalBody(){
  '<div><b>'+(typeof SHOPEE!=="undefined"?SHOPEE.length:0)+'</b><span>SIM Shopee</span></div>'+
  '<div><b>'+PACKS.length+'</b><span>Gói dịch vụ</span></div></div></div>'+
  '<div class="panel"><h3>'+ic("star")+'Ưu đãi tháng</h3>'+
- '<label class="lb" style="margin-top:0">Tiêu đề</label><input class="inp" id="prTitle" value="Combo Internet + TV360 1">'+
- '<label class="lb">Nội dung</label><input class="inp" id="prDesc" value="300 Mbps · Truyền hình TV360 qua ứng dụng trên Smart TV">'+
- '<label class="lb">Giá (đ/tháng)</label><input class="inp" id="prPrice" inputmode="numeric" value="210000">'+
+ '<label class="lb" style="margin-top:0">Tiêu đề</label><input class="inp" id="prTitle" value="'+esc(promoState.title).replace(/"/g,"&quot;")+'">'+
+ '<label class="lb">Nội dung</label><input class="inp" id="prDesc" value="'+esc(promoState.desc).replace(/"/g,"&quot;")+'">'+
+ '<label class="lb">Giá (đ/tháng)</label><input class="inp" id="prPrice" inputmode="numeric" value="'+promoState.price+'">'+
  '<button class="btn" style="margin-top:.8125rem" onclick="savePromo()">'+ic("check")+'Lưu ưu đãi</button></div></div>'+
  '<div class="panel" style="margin-top:1rem"><h3>'+ic("chat")+'Khách hàng gửi</h3>'+
  (subs.length?subs.map(function(s){
@@ -2513,23 +3034,18 @@ function renderInternalBody(){
  '<div class="guide">Web: Danh mục sổ xuống chọn Gói dịch vụ, Internet, Wi-Fi Mesh, Combo, TV360, Camera, SIM 5G, SIM số đẹp, SIM Shopee. Bấm mục nào trang nhảy đúng đề mục đó, menu và thanh tìm kiếm neo trên cùng. Gõ tìm kiếm tới đâu lọc tới đó.<br>'+
  'App: 8 dịch vụ ở màn chính, Bạn cần gì hỗ trợ sổ xuống, thanh dưới Trang chủ · Gói dịch vụ · Lịch hẹn · Liên hệ · Tôi. Nút địa cầu trở về web, nút App Ngọc Thảo mở lại app.<br>'+
  'Giỏ hàng: chọn gói/SIM mới hiện, kéo đi đâu nằm đó, bấm mở khung, hai nút Sao chép đơn và Gửi đơn cho Ngọc Thảo cùng một hàng.<br>'+
- 'Lịch hẹn, báo hỏng, tư vấn, thu cước: khách gửi xong tin vào mục Tôi, đồng thời soạn sẵn để dán vào Zalo gửi Ngọc Thảo.</div></div>'+
- '<div class="panel" style="margin-top:1rem"><h3>'+ic("globe")+'Kết nối Google Drive</h3>'+
- '<div class="guide">1. Mở Google Drive của chủ trang, tạo thư mục dữ liệu.<br>'+
- '2. Mở <code>script.google.com</code>, tạo dự án mới, dán đoạn mã đồng bộ được cấp.<br>'+
- '3. Đặt mật khẩu đồng bộ ở dòng <code>OWNER_KEY = \'...\'</code> (gõ giữa hai dấu nháy đơn).<br>'+
- '4. Triển khai dạng Web app, quyền truy cập: bất kỳ ai có link.<br>'+
- '5. Sao chép link Web app <code>script.google.com/macros/s/.../exec</code> gửi lại để nối vào trang.<br>'+
- '6. Không gửi mật khẩu Google cho bất kỳ ai.</div>'+
- '<label class="lb">Link Web app Apps Script</label><input class="inp" id="driveUrl" placeholder="https://script.google.com/macros/s/…/exec">'+
- '<label class="lb">Mật khẩu đồng bộ</label><input class="inp" id="driveKey" type="password" placeholder="Mật khẩu đồng bộ">'+
- '<button class="btn" style="margin-top:.8125rem" onclick="toast(\'Đã lưu, chờ kiểm tra kết nối\')">'+ic("check")+'Kết nối Drive</button></div>'}
+ 'Lịch hẹn, báo hỏng, tư vấn, thu cước: khách gửi xong tin vào mục Tôi, đồng thời soạn sẵn để dán vào Zalo gửi Ngọc Thảo.<br>'+
+ 'Google Drive: mở mục Kết nối Google Drive ngay dưới, làm theo 8 bước một lần là xong; khung nhập link Web app + mật khẩu đồng bộ nằm ngay dưới mục hướng dẫn đó, trải sẵn luôn không thun lại.</div></div>'+
+ driveGuideHTML();
+ dgMount()}
 function savePromo(){
- document.getElementById("promoTitle").textContent=document.getElementById("prTitle").value;
- document.getElementById("promoDesc").textContent=document.getElementById("prDesc").value;
+ promoState.title=document.getElementById("prTitle").value;
+ promoState.desc=document.getElementById("prDesc").value;
  var p=+document.getElementById("prPrice").value.replace(/\D/g,"");
- if(p)document.getElementById("promoPrice").innerHTML=fmt(p)+'<small style="font-size:.75rem;font-weight:600">/tháng</small>';
- toast("Đã lưu ưu đãi")}
+ if(p)promoState.price=p;
+ applyPromo();
+ toast("Đã lưu ưu đãi");
+ if(window.dgAutoSave)dgAutoSave()}
 /* ===== KHỞI TẠO ===== */
 document.getElementById("webNav").innerHTML=
  '<span class="navwrap"><button type="button" data-nav="danhmuc" onclick="toggleCatMenu(event)" aria-haspopup="true">Danh mục'+ic("chev")+'</button>'+
